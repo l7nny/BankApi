@@ -9,9 +9,13 @@ BankApi is a comprehensive banking application that provides a secure, scalable 
 ##  Stack
 
  **Framework**: ASP.NET Core (.NET 10)
+ 
  **Database**: SQL Server with Entity Framework Core ORM
+ 
  **Authentication**: JWT tokens
+ 
  **Documentation**: Scalar API Reference
+ 
  **Language**: C#
 
 ## Features
@@ -83,7 +87,7 @@ BankApi/
    dotnet run
    ```
 
-   The API will be available at `https://localhost:5001`
+   The API will be available at    https://localhost:5001
 
 ## API Documentation
 
@@ -94,7 +98,6 @@ Once the application is running in development mode, you can access the API docu
 
 
 ## Author
-
 [l7nny](https://github.com/l7nny)
 
 
